@@ -1,0 +1,14 @@
+{
+  "name": "安天长 · 私人抄本",
+  "short_name": "安天长",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3ede0",
+  "theme_color": "#f3ede0",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
